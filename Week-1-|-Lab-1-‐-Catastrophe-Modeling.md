@@ -32,5 +32,28 @@ In this bowtie mind map, the Top Event is labeled as "Joe's Laptop is not backed
 
 You can be too specific as well, but generally, people tend to be too generic.
 
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/268570b9-a72f-42b1-a822-e015bb400be4" />
 
+The threat in the middle and the bottom are provided from the lab, the top one where Joe's Girlfriend prays on 
+his downfall is the one I created.
+
+### Deliverable 4: Consequences
+
+‘Consequences’ are the result from the top event. There can be more than one consequence for every top event. As with the threats, people tend to focus on generic categories instead of describing specific events. 
+
+Try not to focus on injury/ fatality, asset damage, environmental damage, reputation damage or financial damage. Those are broader categories of damage rather than specific consequence event descriptions. Try to describe events like ‘car roll over', ‘oil spill into sea’ or ‘toxic cloud forms'. 
+
+Besides containing more specific information, you’re also helping yourself to think more specifically when coming up with barriers. Think how you want to prevent ‘environmental damage’ versus ‘oil spill into sea'.
+
+<img width="281" height="356" alt="image" src="https://github.com/user-attachments/assets/42a2699f-f64f-46eb-a096-823ba652d613" />
+
+The middle consequence is from the lab, but the one referencing his girlfriend breaking his laptop and him downloading a Trojan are the ones I created.
+
+### Deliverable 5: Barriers
+
+Barriers in the bowtie appear on both sides of the top event. Barriers on the left side interrupt the scenario so that the threats do not occur, and if they do, do not result in a loss of control (the top event). Barriers on the right side make sure that if the top event is reached, the scenario does not escalate into an actual impact (the consequences) and/or they mitigate the impact.
+
+<img width="1310" height="450" alt="image" src="https://github.com/user-attachments/assets/291a22c7-8282-4456-b7b4-9a57878948ac" />
+
+I redid the threats side for this deliverable, so instead of hardware failure, I had done Theft / Loss Laptop. So for this version of the mind map, I did one barrier for each consequence and one barrier for my **"Theft / Loss Laptop"**, two for **"Ransomware / Malware Infection"**, and three for **"Crazy and Manic Girlfriend who prays on Joe's downfall"**
 
