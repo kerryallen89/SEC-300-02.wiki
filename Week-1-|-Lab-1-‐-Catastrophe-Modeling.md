@@ -1,7 +1,5 @@
 # Lab 1: Catastrophe Modeling
 
-https://www.canva.com/design/DAG32qY2IZw/ID74KBU-S87M_pif9cQ-1w/edit?ui=e30
-
 ### Deliverable 1: Create a Hazard
 
 The start of any bowtie is the **"hazard"**. A hazard is something in, around, or part of the organization which has the potential to cause damage. Working with poisonous substances, driving a car, or storing sensitive data are examples of hazardous aspects of an organization. The idea of a hazard is to find the things that are part of your organization and could have a negative impact if control over that aspect is lost. 
