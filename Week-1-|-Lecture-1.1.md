@@ -1,4 +1,4 @@
-# LECTURE 1.1: Why Cybersecurity Needs Better Risk Measurement Models
+# Lecture 1.1: Why Cybersecurity Needs Better Risk Measurement Models
 
 **The link to the Lecture Slides are here -> [Week 1 - Why Cybersecurity Needs Better Risk Measurement Models](https://docs.google.com/presentation/d/1DiqPFZ-4OAEZkYA0kPT7Vx83iJ2nG2PQN2ar_bcsIdY/edit?slide=id.g8f4bd20341_0_1#slide=id.g8f4bd20341_0_1)**
 
