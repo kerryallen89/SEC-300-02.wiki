@@ -57,3 +57,52 @@ Barriers in the bowtie appear on both sides of the top event. Barriers on the le
 
 I redid the threats side for this deliverable, so instead of hardware failure, I had done Theft / Loss Laptop. So for this version of the mind map, I did one barrier for each consequence and one barrier for my **"Theft / Loss Laptop"**, two for **"Ransomware / Malware Infection"**, and three for **"Crazy and Manic Girlfriend who prays on Joe's downfall"**
 
+### Deliverable 6: Escalation factors & Escalation factor barriers
+
+**Part 1:**
+
+Barriers are never perfect. Even the best hardware barrier can fail. Given this fact, what you need to know is why a barrier will fail. This is done using the ‘escalation factor'. Anything that will make a barrier fail can be described in an escalation factor. For instance, a door that opens and closes automatically using an electrical mechanism might fail if there’s a power failure.
+
+The logical next step to manage escalation factors is to create barriers for your escalation factors, aptly named ‘escalation factor barriers'. In this case, it could be a backup generator.
+
+Requirement: Add escalation factors for the barriers with potential to fail. Do this for as many of your barriers as you can, at minimum provide 4.
+
+<img width="1216" height="672" alt="image" src="https://github.com/user-attachments/assets/60e309ab-98f1-4e6a-9414-daae0b8ab5c6" />
+
+Here is my mind map with escalation factors added to the barriers for the consequences and threats.
+
+Requirement: As shown in the screenshot below, you can add barriers to your escalation factors. Provide barriers to all escalation factors for this deliverable.
+
+<img width="1428" height="748" alt="image" src="https://github.com/user-attachments/assets/11d57db0-7b8e-4f19-bd31-a1aafafcc54f" />
+
+Here is my mind map with barriers added to the escalation factors for the barriers that are attached to the consequences and threats.
+
+**Part 2:**
+
+Using what you know now, create your own diagram using a scenario of your choice. Have at least 3 threats, 3 consequences, 1 barrier for each, and 3 escalation factors with barriers of their own. Use the Hazards below if you are struggling to find one yourself.
+
+* Hazards you can use if you can’t think of any:
+* Working at a high height
+* Driving a Vehicle
+* Lifting Operations (like a forklift)
+* Riding a Bike
+* Playing Football
+
+<img width="1576" height="806" alt="image" src="https://github.com/user-attachments/assets/57bd01c6-3da3-441a-8cd3-6b01764641c2" />
+
+This is the mind map I made, where **Forklift Operation** is the hazard and the **Forklift tipping over** is the top event.
+
+**Part 3:**
+
+With the diagram you made, answer the following questions:
+
+**1. Do you understand what can go wrong?** 
+* By recognizing key risks, we can understand what had gone wrong. This can be done by identifying that the forklift tips over from overloading the forks, crucial operator error, sudden acceleration whether it be from a ETC (electronic throttle control) or a stuck pedal, or mechanical malfunctions. The outcomes of these risks can be severe, leading to serious injuries or fatalities, damaged equipment, and costly setbacks like interrupted operations and product loss.
+
+**2. Do you know what your systems are to prevent this from happening?**
+* In order to prevent these incidents from occurring, we have a combination of barriers and controls is in place to reduce the chance. Such preventive actions include thorough operator training and certifications, adherence to strict inspection routines, enforcement of speed limits at warehouses, and careful attention to proper loading and pallet management. Authoritative parties such as warehouse supervisors and maintenance teams oversee these controls to ensure they are consistently applied and updated to current OSHA standards.
+
+**3. Do you have information to assure they are working effectively?**
+* To make sure our safety systems actually do their job, we keep a close eye on them through routine checks and regular feedback. We run audits, inspect equipment, and stay on top of whether operators are following safety procedures, so there’s always room to improve. Whenever something goes wrong or an incident occurs, we get together to figure out what happened and quickly make any necessary fixes.
+
+
