@@ -48,6 +48,8 @@
 
 **FAIR Ch. 4**
 
+[FAIR Terminology (Class Version) Slides](https://docs.google.com/presentation/d/10LMLxfsxgaB2TbNHzKRQ2bAO4YKl4o5YI3wkbBNpCwk/edit?slide=id.g22dccd78799_0_0#slide=id.g22dccd78799_0_0)
+
 ### Threat Exercise
 
 Determine whether the items on this list are truly FAIR-defined Threats or not:
@@ -89,7 +91,22 @@ Some common TComs include:
 
 Tell us what TCom you would attribute this profile to:
 
+| Motive | Ideology |
+| Primary Intent  | Damage/Destroy |
+| Sponsorship | Unknown/Unrecognized |
+| Preferred Target Characteristics | Entities or people that represent conflicting ideology |
+| Preferred Targets | Human, critical infrastructure, high profile buildings |
+| Capability | Varies by attack vector, technological skills can reach highly advanced levels |
+| Personal Risk Tolerance | Very high, up to and including death |
+| Concern For Collateral Damage | Very Low |
 
+**Some Common TComs Include:**
+* Nation States
+* Cyber Criminals
+* Terrorists
+* Insiders
+* Privileged Insiders
+* Non-Privileged Insiders
 
 
 
