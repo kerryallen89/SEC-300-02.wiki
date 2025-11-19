@@ -1,0 +1,97 @@
+# Measurement & Risk Matrices
+
+**How to Measure Anything CH 2 + 4**
+
+### Misconceptions
+
+* Concept
+* Method
+* Object
+
+### 3 Reasons
+
+* _Concept of Measurement:_ The definition of measurement itself is widely misunderstood. If one understands what measurement actually means, things become way more measurable.
+* _Object of Measurement:_ The thing being measured is not well defined. Sloppy and ambiguous. Language gets in the way of measurement
+* _Methods of Measurement:_ many procedures of empirical observation are not well known. If people were familiar with some of these basic methods, it would become apparent that many things thought to be immeasurable are not only measurable but may have already been measured.
+
+## What is Measurement? 
+
+**A quantitatively expressed reduction of uncertainty based on one or more observations**
+
+### Types of Measurement
+
+1. Nominal  - Categories
+2. Interval - Celsius or Dollars
+3. Ordinal - Ex. Admin Rights
+4. Ratio - Celsius or Dollars
+
+## Bayesian Measurement 
+**New information can update prior probabilities**
+
+### Object of Measurement
+**Clarification Chain**
+
+1. If it matters at all, it is detectable/observable
+2. If it is detectable, it can be detected as an amount or range of possible amounts
+3. If it can be detected of a range of possible amounts, it can be measured.
+
+## Risk Matrices and Lies
+**What are the problems?**
+
+### Arbitrary Features
+
+<img width="2095" height="907" alt="{961FE0F7-CC06-479F-B31B-453996CEEF1B}" src="https://github.com/user-attachments/assets/9be0e0df-6b3b-40f0-9cc1-b5425e66ed95" />
+
+#
+
+# F.A.I.R Terminology (Threats)
+
+**FAIR Ch. 4**
+
+### Threat Exercise
+
+Determine whether the items on this list are truly FAIR-defined Threats or not:
+
+* Advanced Persistent Threat
+  * Yes, threat group
+* Hacktivist
+  * Yes, an individual person
+* Cloud
+  * No, it's a thing/platform
+* Voice Over IP
+  * No, a thing/platform
+* Social Engineering
+  * No, form of attack
+* Organized Crime Syndicate
+  * Yes, group/individual
+* State Sponsored Attacks
+  * No, threat event
+* Social Networking
+  * No, platform/thing
+* Mobile devices/applications
+  * No platform/thing
+* DDoS
+  * No, form of attack
+
+### Threat Communities
+
+It is more effective to treat threats like groups rather than individuals. Models based on entire groups allow us to get close to characteristic rates rather than individual actions.
+
+Some common TComs include:
+* Nation States
+* Cyber Criminals
+* Terrorists
+* Insiders
+* Privileged Insiders
+* Non-Privileged Insiders
+
+### Threat Profile Exercise
+
+Tell us what TCom you would attribute this profile to:
+
+
+
+
+
+
+
