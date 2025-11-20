@@ -92,8 +92,8 @@ Some common TComs include:
 ### Threat Profile Exercise
 
 Tell us what TCom you would attribute this profile to:
-
 | Motive | Ideology |
+|  :---:   |  :---:   |
 | Primary Intent  | Damage/Destroy |
 | Sponsorship | Unknown/Unrecognized |
 | Preferred Target Characteristics | Entities or people that represent conflicting ideology |
@@ -110,7 +110,42 @@ Tell us what TCom you would attribute this profile to:
 * Privileged Insiders
 * Non-Privileged Insiders
 
+### Factors to Consider
 
+* Threat Capability
+  * What is their skill set?
+* Threat Event Frequency
+  * How often do they attack us?
+* Asset
+  * Are they interested in our asset under review?
+  * Do we have what they’re interested in?
+* Harm
+  * What is the intention?
+  * CIA
 
+### Threat Agent library
+* Collection of information about TComs
+* Table of various attributes associated with threat agents
+* Key concept is to focus on relevant TComs for your organization
 
+<img width="856" height="308" alt="image" src="https://github.com/user-attachments/assets/c7266d1a-c91f-4ebe-8c20-4ed46ef2b43e" />
 
+<img width="880" height="316" alt="image" src="https://github.com/user-attachments/assets/cb5b3c69-0edf-458d-9527-8deff7cb9f52" />
+
+### Forms of Loss (Threat Events)
+* Productivity 
+  * Reduction/Monetary
+* Response
+  * Managing events
+* Replacement
+  * Physical asset management
+* Competitive Advantage
+  * Intellectual property
+* Fines/Judgements
+  * Regulatory bodies/agencies
+* Reputation
+  * Often flows into other forms of loss
+
+### Next Up
+
+Putting together risk profiles with Threat Profiles, Event Analysis, and Loss Analysis
