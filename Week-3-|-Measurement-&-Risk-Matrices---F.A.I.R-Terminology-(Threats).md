@@ -25,6 +25,8 @@
 3. Ordinal - Ex. Admin Rights
 4. Ratio - Celsius or Dollars
 
+Here is more info on these provided by Prof: [Types of Measurements for Data - Microbe Notes](https://microbenotes.com/nominal-ordinal-interval-and-ratio-data/)
+
 ## Bayesian Measurement 
 **New information can update prior probabilities**
 
