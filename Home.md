@@ -11,6 +11,7 @@
   * [Week 1 - Why Cybersecurity Needs Better Risk Measurement Models](https://github.com/kerryallen89/SEC-300-02/wiki/Week-1-%7C-Lecture-1.1)
   * [Week 2- F.A.I.R Concepts and Ontology](https://github.com/kerryallen89/SEC-300-02/wiki/Week-2-%7C-Lecture-2.1#lecture-21---fair-concepts-and-ontology)
   * [Week 3 - Measurement & Risk Matrices F.A.I.R Terminology (Threats)](https://github.com/kerryallen89/SEC-300-02/wiki/Week-3-%7C-Measurement-&-Risk-Matrices---F.A.I.R-Terminology-(Threats))
+  * [Week 4 - Measurement and Analysis with FAIR ](https://github.com/kerryallen89/SEC-300-02/wiki/Week-4-%7C-Lecture-4.1)
 * Labs:
   * [Week 1 - Lab 1: Catastrophe Modeling](https://github.com/kerryallen89/SEC-300-02/wiki/Week-1-%7C-Lab-1-%E2%80%90-Catastrophe-Modeling)
   * NO LAB 😓
