@@ -16,6 +16,8 @@
   * NO LAB 😓
   * [Week 3 - Lab 2: Risk Matrices and FAIR Threat Profiling](https://github.com/kerryallen89/SEC-300-02/wiki/Week-3-%7C-Lab-2:-Risk-Matrices-and-FAIR-Threat-Profiling)
   * [Week 4 - Lab 3: Calibrated Estimates](https://github.com/kerryallen89/SEC-300-02/wiki/Week-4-%7C-Lab-3:-Calibrated-Estimates)
+* Final:
+  * Nuh uh, not being added loser 😭
 ## Course Stuff
 
 ### Course Objectives:
